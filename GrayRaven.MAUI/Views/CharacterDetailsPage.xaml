@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewmodel="clr-namespace:GrayRaven.MAUI.ViewModels"
+             x:DataType="viewmodel:CharacterDetailsViewModel"
+             x:Class="GrayRaven.MAUI.Views.CharacterDetailsPage"
+             Title="Character Details">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Label Text="{Binding Character.Name}" FontSize="Large" FontAttributes="Bold" HorizontalTextAlignment="Center" />
+            <Label Text="{Binding Character.Title}" FontSize="Medium" HorizontalTextAlignment="Center" />
+
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+                  ColumnDefinitions="Auto, *"
+                  RowSpacing="5"
+                  ColumnSpacing="10">
+
+                <Label Grid.Row="0" Grid.Column="0" Text="Rank:" FontAttributes="Bold" />
+                <Label Grid.Row="0" Grid.Column="1" Text="{Binding Character.Rank}" />
+
+                <Label Grid.Row="1" Grid.Column="0" Text="Class:" FontAttributes="Bold" />
+                <Label Grid.Row="1" Grid.Column="1" Text="{Binding Character.Class}" />
+
+                <Label Grid.Row="2" Grid.Column="0" Text="Element:" FontAttributes="Bold" />
+                <Label Grid.Row="2" Grid.Column="1" Text="{Binding Character.Element}" />
+
+                <Label Grid.Row="3" Grid.Column="0" Text="Weapon:" FontAttributes="Bold" />
+                <Label Grid.Row="3" Grid.Column="1" Text="{Binding Character.Weapon}" />
+
+                <Label Grid.Row="4" Grid.Column="0" Text="Signature Weapon:" FontAttributes="Bold" />
+                <Label Grid.Row="4" Grid.Column="1" Text="{Binding Character.Signature}" />
+
+                <Label Grid.Row="5" Grid.Column="0" Text="Faction:" FontAttributes="Bold" />
+                <Label Grid.Row="5" Grid.Column="1" Text="{Binding Character.Faction}" />
+
+                <Label Grid.Row="6" Grid.Column="0" Text="Service Time:" FontAttributes="Bold" />
+                <Label Grid.Row="6" Grid.Column="1" Text="{Binding Character.ServiceTime}" />
+
+                <Label Grid.Row="7" Grid.Column="0" Text="Mental Age:" FontAttributes="Bold" />
+                <Label Grid.Row="7" Grid.Column="1" Text="{Binding Character.MentalAge}" />
+
+                <Label Grid.Row="8" Grid.Column="0" Text="Activation Date:" FontAttributes="Bold" />
+                <Label Grid.Row="8" Grid.Column="1" Text="{Binding Character.ActivationDate}" />
+
+                <Label Grid.Row="9" Grid.Column="0" Text="Height:" FontAttributes="Bold" />
+                <Label Grid.Row="9" Grid.Column="1" Text="{Binding Character.Height}" />
+
+                <Label Grid.Row="10" Grid.Column="0" Text="Weight:" FontAttributes="Bold" />
+                <Label Grid.Row="10" Grid.Column="1" Text="{Binding Character.Weight}" />
+
+                <Label Grid.Row="11" Grid.Column="0" Text="Vital Fluid Type:" FontAttributes="Bold" />
+                <Label Grid.Row="11" Grid.Column="1" Text="{Binding Character.VitalFluidType}" />
+
+                <Label Grid.Row="12" Grid.Column="0" Text="Gift:" FontAttributes="Bold" />
+                <Label Grid.Row="12" Grid.Column="1" Text="{Binding Character.Gift}" />
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
