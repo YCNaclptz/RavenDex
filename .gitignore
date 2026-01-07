@@ -1,0 +1,87 @@
+# Visual Studio
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Packages
+*.nupkg
+*.snupkg
+**/packages/
+**/node_modules/
+
+# Rider
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Misc
+*.DS_Store
+Thumbs.db
+
+# Resharper
+*.DotSettings.user
+
+# Xamarin/MAUI specific
+# Ignore Xamarin.Android Resource.Designer.cs files
+**/*.Droid/**/[Rr]esource.[Dd]esigner.cs
+**/*.Android/**/[Rr]esource.[Dd]esigner.cs
+**/Android/**/[Rr]esource.[Dd]esigner.cs
+**/Droid/**/[Rr]esource.[Dd]esigner.cs
+
+# Xcode
+build/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.xcidecumentation
+!default.xcidecumentation
+*.xccheckout
+!default.xccheckout
+*.moved-aside
+!default.moved-aside
+*.xcuserstate
+!default.xcuserstate
+*.xcscmblueprint
+!default.xcscmblueprint
+*.xcscheme
+!default.xcscheme
+*.xcscheme.user
+!default.xcscheme.user
+
+# Android
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.keystore
+local.properties
+.gradle/
+build/
+
+# iOS
+*.ipa
+
+# Windows
+AppPackages/
+BundleArtifacts/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
