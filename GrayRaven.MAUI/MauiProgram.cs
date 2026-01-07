@@ -1,5 +1,6 @@
 using Microsoft.Extensions.Logging;
 using GrayRaven.MAUI.Services;
+using GrayRaven.MAUI.ViewModels;
 using Microsoft.Extensions.Caching.Memory;
 
 namespace GrayRaven.MAUI;
@@ -25,6 +26,9 @@ public static class MauiProgram
 
 		builder.Services.AddSingleton<PgrApiService>();
 		builder.Services.AddSingleton<IMemoryCache, MemoryCache>();
+
+		builder.Services.AddSingleton<CharactersViewModel>();
+		builder.Services.AddTransient<CharacterDetailsViewModel>();
 
 		return builder.Build();
 	}
