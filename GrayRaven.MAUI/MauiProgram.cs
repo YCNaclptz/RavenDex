@@ -1,4 +1,6 @@
 using Microsoft.Extensions.Logging;
+using GrayRaven.MAUI.Services;
+using Microsoft.Extensions.Caching.Memory;
 
 namespace GrayRaven.MAUI;
 
@@ -19,8 +21,10 @@ public static class MauiProgram
 		builder.Logging.AddDebug();
 #endif
 		
-		// Registering MainPage which is part of the default template.
 		builder.Services.AddSingleton<MainPage>();
+
+		builder.Services.AddSingleton<PgrApiService>();
+		builder.Services.AddSingleton<IMemoryCache, MemoryCache>();
 
 		return builder.Build();
 	}
