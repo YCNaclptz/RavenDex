@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:model="clr-namespace:GrayRaven.MAUI.Models"
+             xmlns:viewmodel="clr-namespace:GrayRaven.MAUI.ViewModels"
+             x:DataType="viewmodel:CharactersViewModel"
+             x:Class="GrayRaven.MAUI.MainPage"
+             Title="Characters">
+
+    <Grid RowDefinitions="Auto, Auto, *">
+        <SearchBar Placeholder="Search by name or title..."
+                     Text="{Binding SearchText}"
+                     Grid.Row="0"/>
+
+        <HorizontalStackLayout Grid.Row="1" Spacing="10" Padding="10">
+            <Picker Title="Rank" ItemsSource="{Binding Ranks}" SelectedItem="{Binding SelectedRank}" />
+            <Picker Title="Class" ItemsSource="{Binding Classes}" SelectedItem="{Binding SelectedClass}" />
+            <Picker Title="Weapon" ItemsSource="{Binding Weapons}" SelectedItem="{Binding SelectedWeapon}" />
+            <Button Text="Clear" Command="{Binding ClearFiltersCommand}" />
+        </HorizontalStackLayout>
+
+        <RefreshView Grid.Row="2"
+                     IsRefreshing="{Binding IsBusy}"
+                     Command="{Binding LoadCharactersCommand}">
+            <CollectionView ItemsSource="{Binding Characters}"
+                            SelectionMode="Single"
+                            SelectionChangedCommand="{Binding GoToDetailsCommand}"
+                            SelectionChangedCommandParameter="{Binding Source={RelativeSource Self}, Path=SelectedItem}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="model:Character">
+                        <Frame Padding="10" Margin="5" BorderColor="LightGray" CornerRadius="5">
+                            <Grid ColumnDefinitions="Auto, *">
+                                <!-- Placeholder for character image -->
+                                <BoxView Grid.Column="0" Color="Gray" WidthRequest="60" HeightRequest="60" />
+                                <VerticalStackLayout Grid.Column="1" Margin="10,0,0,0">
+                                    <Label Text="{Binding Name}" FontAttributes="Bold" />
+                                    <Label Text="{Binding Title}" />
+                                    <Label Text="{Binding Rank}" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </RefreshView>
+
+        <ActivityIndicator IsVisible="{Binding IsBusy}"
+                           IsRunning="{Binding IsBusy}"
+                           HorizontalOptions="Center"
+                           VerticalOptions="Center"
+                           Grid.Row="2"/>
+    </Grid>
+
+</ContentPage>

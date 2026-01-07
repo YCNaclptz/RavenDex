@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrayRaven.MAUI", "GrayRaven.MAUI\GrayRaven.MAUI.csproj", "{296FFF96-C8C5-4532-B0FF-4CF02590C256}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrayRaven.MAUI.Tests", "GrayRaven.MAUI.Tests\GrayRaven.MAUI.Tests.csproj", "{4AB9769F-01DE-4FE7-93AD-3D48618C412D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{296FFF96-C8C5-4532-B0FF-4CF02590C256}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{296FFF96-C8C5-4532-B0FF-4CF02590C256}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{296FFF96-C8C5-4532-B0FF-4CF02590C256}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{296FFF96-C8C5-4532-B0FF-4CF02590C256}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4AB9769F-01DE-4FE7-93AD-3D48618C412D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4AB9769F-01DE-4FE7-93AD-3D48618C412D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4AB9769F-01DE-4FE7-93AD-3D48618C412D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4AB9769F-01DE-4FE7-93AD-3D48618C412D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
